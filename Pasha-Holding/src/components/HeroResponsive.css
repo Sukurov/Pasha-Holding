@@ -276,13 +276,19 @@
     height: 9px;
   }
 
-  /* Ağ dekorasiyanı digər elementlərin üstündə göstərir */
+  /* Ağ dekorasiyanı ekranın ən dibinə yapışdırır */
   .white-div {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
     z-index: 5;
   }
 
   /* Ağ dekorativ şəkil */
   .white-div img {
+    display: block;
+    width: 100%;
     min-height: 90px;
     object-fit: fill;
   }
@@ -318,23 +324,6 @@
     max-height: 58lvh;
     object-fit: contain;
     object-position: bottom;
-  }
-
-  /* Ağ dekorasiyanı ekranın ən dibinə yapışdırır */
-  .white-div {
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    z-index: 5;
-  }
-
-  /* Ağ dekorativ şəkil */
-  .white-div img {
-    display: block;
-    width: 100%;
-    min-height: 90px;
-    object-fit: fill;
   }
 
   /* Footer boşluqları (üzən panelin altında qalmaması üçün) */
