@@ -1,5 +1,4 @@
-
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 import { gsap } from 'gsap';
 import './Hero.css';
 import './HeroResponsive.css';
@@ -107,6 +106,11 @@ export default function Hero() {
                     <img src="/images/bina.png" alt="PAŞA Holding" />
                 </div>
 
+                {/* Aşağı dekorativ şəkil (hero-main daxilində) */}
+                <div className="white-div">
+                    <img src="/images/white.png" alt="" />
+                </div>
+
             </div>
 
             {/* Footer */}
@@ -154,11 +158,6 @@ export default function Hero() {
                     </div>
                 </div>
 
-            </div>
-
-            {/* Aşağı dekorativ şəkil */}
-            <div className="white-div">
-                <img src="/images/white.png" alt="" />
             </div>
         </>
     );
