@@ -279,18 +279,20 @@
   /* Ağ dekorasiyanı ekranın ən dibinə yapışdırır */
   .white-div {
     position: fixed;
-    bottom: 0;
+    bottom: -100px;
     left: 0;
     width: 100%;
-    z-index: 5;
+    z-index: 555;
+    pointer-events: none;
   }
 
   /* Ağ dekorativ şəkil */
   .white-div img {
     display: block;
     width: 100%;
-    min-height: 90px;
+    height: 190px;
     object-fit: fill;
+    z-index: 555;
   }
 }
 
