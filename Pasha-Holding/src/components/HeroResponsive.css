@@ -279,7 +279,7 @@
   /* Ağ dekorasiyanı ekranın ən dibinə yapışdırır */
   .white-div {
     position: fixed;
-    bottom: -100px;
+    bottom: 0%;
     left: 0;
     width: 100%;
     z-index: 555;
