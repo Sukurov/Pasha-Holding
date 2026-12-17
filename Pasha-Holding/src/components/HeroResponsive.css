@@ -196,33 +196,32 @@
     width: 80px;
   }
 
-    .hero-img {
-        position: absolute;
-        bottom: 0;
-        left: 0;
+  .hero-img {
+    position: absolute;
+    bottom: 0;
+    left: 0;
 
-        z-index: 4;
+    z-index: 4;
 
-        display: flex;
-        align-items: flex-end;
-        justify-content: center;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
 
-        width: 100%;
-        height: 62lvh;
+    width: 100%;
+    height: 62lvh;
 
-        margin: 0;
-    }
+    margin: 0;
+  }
 
-    .hero-img img {
-        width: auto;
-        height: 100%;
-        max-width: 95%;
-        max-height: 58lvh;
+  .hero-img img {
+    width: auto;
+    height: 100%;
+    max-width: 95%;
+    max-height: 58lvh;
 
-        object-fit: contain;
-        object-position: bottom;
-    }
-
+    object-fit: contain;
+    object-position: bottom;
+  }
 
   /* Footer-in mobil görünüşü (düymələrin üstündə qalması üçün) */
   .footer-main {
@@ -319,6 +318,23 @@
     max-height: 58lvh;
     object-fit: contain;
     object-position: bottom;
+  }
+
+  /* Ağ dekorasiyanı ekranın ən dibinə yapışdırır */
+  .white-div {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 5;
+  }
+
+  /* Ağ dekorativ şəkil */
+  .white-div img {
+    display: block;
+    width: 100%;
+    min-height: 90px;
+    object-fit: fill;
   }
 
   /* Footer boşluqları (üzən panelin altında qalmaması üçün) */
