@@ -157,14 +157,8 @@
     position: relative;
     display: flex;
     flex-direction: column;
-
-    height: 100vh;
-    height: 100lvh; /* LinkedIn-in üzən panelinin arxasına qədər uzanır */
-    min-height: 100lvh;
-
     padding: 0 20px;
     overflow: hidden;
-
     box-sizing: border-box;
   }
 
