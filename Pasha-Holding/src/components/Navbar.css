@@ -294,9 +294,9 @@ body {
     z-index: 1000;
     width: 100%;
     background: transparent;
-
-    /* Fon rənginin dəyişməsinə keçid effekti verir */
-    transition: background 0.3s ease;
+    transform: translateZ(0);
+    -webkit-transform: translateZ(0);
+    transition: background-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 /* Daxili səhifələrdə menyu yazılarını və ikonları yaşıl edir */
@@ -345,14 +345,13 @@ body {
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
     padding-top: 12px;
     padding-bottom: 12px;
-    transition: all 0.1s ease;
     z-index: 99999;
 }
+
 
 /* Scroll zamanı logo ölçüsünü kiçildir */
 .main-nav.inner-page.scrolled .logo img {
     width: 140px;
-    transition: width 0.2s ease;
 }
 
 /* Scroll zamanı dil seçiminin çərçivəsini yaşıl edir */

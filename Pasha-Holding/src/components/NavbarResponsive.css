@@ -82,26 +82,38 @@
         flex-direction: column;
 
         width: 100%;
-        height: 100vh;
-        height: 100dvh;
+        height: 100lvh;
+        max-height: 100dvh;
 
-        padding: 110px 30px 35px;
+        padding: 110px 30px calc(35px + env(safe-area-inset-bottom));
 
         overflow-y: auto;
         overflow-x: hidden;
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior: contain;
 
         background: #608AC4;
 
         /* Menyu bağlı olduqda gizlədilir */
         opacity: 0;
         visibility: hidden;
-        transform: translateX(100%);
+        transform: translate3d(100%, 0, 0);
+        pointer-events: none;
+        will-change: transform, opacity;
 
         transition:
-            transform 0.4s ease,
-            opacity 0.4s ease,
-            visibility 0.4s ease;
+            transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+            opacity 0.25s ease,
+            visibility 0.32s ease;
     }
+
+    .nav-top-bottom.menu-open {
+        opacity: 1;
+        visibility: visible;
+        transform: translate3d(0, 0, 0);
+        pointer-events: auto;
+    }
+
 
     /* Mobil menyu açıldıqda */
     .nav-top-bottom.menu-open {

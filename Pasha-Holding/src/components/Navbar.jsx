@@ -35,24 +35,19 @@ function Navbar() {
 
     // Scroll hadisəsini izləyir və Navbar-ın görünüşünü dəyişir
     useEffect(() => {
+    const handleScroll = () => {
+        const nextScrolled = window.scrollY > 50;
+        setScrolled(prev => (prev === nextScrolled ? prev : nextScrolled));
+    };
 
-        // İstifadəçi 50px-dən çox aşağı düşdükdə scrolled true olur
-        const handleScroll = () => {
-            setScrolled(window.scrollY > 50);
-        };
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    handleScroll();
 
-        // Scroll hadisəsini dinləməyə başlayır
-        window.addEventListener('scroll', handleScroll);
+    return () => {
+        window.removeEventListener('scroll', handleScroll);
+    };
+}, []);
 
-        // Səhifə açıldıqda mövcud scroll vəziyyətini yoxlayır
-        handleScroll();
-
-        // Komponent bağlandıqda hadisə dinləyicisini silir
-        return () => {
-            window.removeEventListener('scroll', handleScroll);
-        };
-
-    }, [pathname]);
 
     // Seçilmiş alt menyunu açır, yenidən kliklədikdə bağlayır
     const toggleDropdown = (id) => {
