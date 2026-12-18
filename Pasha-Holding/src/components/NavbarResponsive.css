@@ -148,7 +148,6 @@
         gap: 0;
     }
 
-    /* Hər menyu bölməsinin görünüşü */
     .dropdown-parent {
         padding: 14px 0;
         border-bottom: 1px solid rgba(255, 255, 255, 0.2);
@@ -159,47 +158,34 @@
         width: 100%;
         text-align: left;
         font-size: 16px;
+        -webkit-tap-highlight-color: transparent;
     }
 
     /* Mobil dropdown menyunun ilkin vəziyyəti */
     .dropdown {
         position: static;
+        display: none;
         width: 100% !important;
 
-        max-height: 0;
-        padding: 0;
-        margin-top: 0;
-
-        overflow: hidden;
+        padding: 8px 0;
+        margin-top: 12px;
 
         border-radius: 8px;
         background: rgba(255, 255, 255, 0.12);
 
-        opacity: 0;
-        visibility: hidden;
         transform: none;
-
-        transition:
-            max-height 0.3s ease,
-            opacity 0.3s ease,
-            margin 0.3s ease,
-            visibility 0.3s ease;
+        box-shadow: none;
     }
 
     /* Mobil ekranda hover dropdown-u açmır */
     .dropdown-parent:hover .dropdown {
-        opacity: 0;
-        visibility: hidden;
+        display: none;
     }
 
     /* Dropdown yalnız kliklə açıldıqda görünür */
     .dropdown-parent.dropdown-open .dropdown {
-        max-height: 500px;
-        padding: 8px 0;
-        margin-top: 12px;
-
-        opacity: 1;
-        visibility: visible;
+        display: flex;
+        flex-direction: column;
     }
 
     /* Dropdown daxilindəki linklər */
@@ -208,13 +194,17 @@
         padding: 11px 15px;
         color: white;
         font-size: 14px;
+        -webkit-tap-highlight-color: transparent;
+        transition: background-color 0.15s ease;
     }
 
     /* Dropdown linkinə toxunduqda */
-    .dropdown a:hover {
-        padding-left: 22px;
-        background: rgba(255, 255, 255, 0.12);
+    .dropdown a:hover,
+    .dropdown a:active {
+        padding-left: 15px;
+        background: rgba(255, 255, 255, 0.18);
     }
+
 
     /* Daxili səhifələrdə mobil menyunun ağ fonu */
     .main-nav.inner-page .nav-top-bottom,

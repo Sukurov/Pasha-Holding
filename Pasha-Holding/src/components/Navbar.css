@@ -155,7 +155,7 @@ body {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    width: 400px;
+    width: 420px;
     padding: 15px 0;
     border-radius: 15px;
     background: white;
@@ -213,12 +213,12 @@ body {
 
 /* İkinci dropdown-dan başlayaraq menyuların enini 200px edir */
 .dropdown-parent:nth-child(n + 2) .dropdown {
-    width: 200px;
+    width: 220px;
 }
 
 /* Yeddinci dropdown-dan başlayaraq menyuların enini 150px edir */
 .dropdown-parent:nth-child(n + 7) .dropdown {
-    width: 150px;
+    width: 180px;
 }
 
 
